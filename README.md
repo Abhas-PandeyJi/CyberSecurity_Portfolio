@@ -1,40 +1,50 @@
 # Abhas Pandey — Cybersecurity Portfolio
 
-A responsive, static portfolio website built with HTML, CSS and a small amount of JavaScript. No framework, build step, backend, database, or paid service is required.
+A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript. It is designed for GitHub Pages and does not require a server, database, build step, or paid hosting plan.
 
 ## Preview locally
 
-Open `index.html` in a browser. For a local web server, run:
+1. Extract the ZIP archive.
+2. Open `index.html` in a modern browser.
+3. Keep `styles.css`, `script.js`, and `favicon.svg` in the same folder as `index.html`.
 
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Google Fonts are loaded from Google Fonts when an internet connection is available; the site falls back to system fonts otherwise.
 
 ## Publish free with GitHub Pages
 
-1. Create or sign in to a GitHub account at https://github.com.
-2. Create a **public** repository named exactly `YOUR-GITHUB-USERNAME.github.io` (replace the placeholder with your GitHub username).
-3. Upload all files from this folder to the repository's root. Keep `index.html` at the root.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/(root)**, then save.
-6. Wait for the deployment to complete. Your website address will be `https://YOUR-GITHUB-USERNAME.github.io/`.
+1. Create or sign in to a GitHub account at <https://github.com/>.
+2. Create a **public** repository named exactly `YOUR-GITHUB-USERNAME.github.io`.
+3. Extract this ZIP file on your computer.
+4. Upload the *contents* of the `abhas-cybersecurity-portfolio` folder to the root of that repository. `index.html` must be at the repository root, not inside another nested folder.
+5. Open the repository's **Settings → Pages**.
+6. Under **Build and deployment**, choose **Deploy from a branch**.
+7. Select branch `main` and folder `/ (root)`, then save.
+8. After GitHub finishes publishing, the site will be available at `https://YOUR-GITHUB-USERNAME.github.io/`.
 
-GitHub Pages is free for public repositories on GitHub Free. Its public website and source repository are visible to everyone. Do not upload personal documents, customer data, employer-confidential material, secrets, access tokens, or internal screenshots.
+GitHub Pages setup guide: <https://docs.github.com/en/pages/quickstart>.
 
-Official guide: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+## Interactive features
 
-## Before publishing — important content checks
+- Click the Endpoint, Cloud, Network, and Identity nodes in the hero illustration to reveal a short explanation.
+- Filter selected work by SIEM, Detection, Automation, and Cloud.
+- Expand project summaries to see a sanitised example workflow.
+- Switch between the KQL and regex examples in the detection workbench and copy the sample code.
+- Copy the published portfolio URL from the contact panel.
+- Mobile navigation, active-section indication, reading progress, and subtle scroll-reveal effects.
 
-- Confirm current designation, employer wording, and employment dates.
-- Add exact dates for Jio Platforms, Cybalt / Black Box Network Services, and Tata Communications.
-- Verify the exact awarded names and issue dates for LRSA and LRPA. Keep Securonix as a learning path unless a formal certificate was awarded.
-- Confirm how the university result should be written: `84.3` is shown as provided; specify percentage or CGPA only after checking the marksheet.
-- Review every technology and project statement for accuracy and remove anything that is not yours to claim.
-- Add measurable outcomes only when you can substantiate them (for example, number of sources onboarded, parsing improvements, reduced manual steps, or detection coverage).
-- Add a professional email or a PDF CV only if you want it public. The site currently uses LinkedIn as the contact route.
+The KQL and regex snippets are educational examples only. Validate schemas, thresholds, assumptions, and edge cases in a test environment before adapting them for real monitoring.
 
-## Security and privacy notes
+## Before publishing
 
-This site is static and does not collect visitor information or have a contact form. It links to your public LinkedIn profile. Do not add employer/customer names, real IP addresses, hostnames, screenshots, internal detection logic, incident data, credentials, or proprietary architecture. Keep any public case study high-level and sanitised.
+- Verify employer names, role titles, dates, and credential names against your records.
+- Add only certificates that you have actually earned. Keep learning paths clearly labelled as learning paths.
+- Consider adding links to public, sanitised GitHub projects or lab write-ups as you create them.
+- Do not publish customer names, client logs, internal diagrams, tenant details, IP addresses, credentials, or confidential work artefacts.
+- The website and its source repository are public. Do not add private phone numbers, home addresses, personal documents, or other information you do not want indexed or copied.
+
+## Files
+
+- `index.html` — page content and structure
+- `styles.css` — responsive visual design
+- `script.js` — interactions and navigation behaviour
+- `favicon.svg` — browser tab icon
